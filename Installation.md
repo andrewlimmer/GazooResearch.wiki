@@ -1,6 +1,5 @@
 ### Install docker
-Mac:<br>
-[https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
+Mac: [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
 
 ### Install docker compose
 Install docker-compose if not installed with docker (separate instillation in linux) <br>
