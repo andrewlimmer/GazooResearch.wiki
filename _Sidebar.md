@@ -1,8 +1,7 @@
-- [Installation](#installation)
-[Link Text](Installation)
+- [Installation](Installation)
 
 - [Start Clinical Document](#start-clinical-document)
 - [Accessing Clinical Document](#accessing-clinical-document)
 - Components:
-	- [PgAdmin](#pgadmin)
+- [PgAdmin](#pgadmin)
     - [Jupyter Notebook](#jupyter)
