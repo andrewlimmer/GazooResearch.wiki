@@ -1,4 +1,4 @@
-[Mac Installation](https://github.com/andrewlimmer/ClinicalDocument/wiki/Mac-Installation)
+[Installation Apple](https://github.com/andrewlimmer/ClinicalDocument/wiki/Mac-Installation)
 
 [Start _ClinicalDocument_](https://github.com/andrewlimmer/ClinicalDocument/wiki/Start-ClinicalDocument)
 
