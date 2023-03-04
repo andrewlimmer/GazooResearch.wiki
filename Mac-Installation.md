@@ -5,7 +5,6 @@ Mac: [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.
 Ref: [https://mac.install.guide/homebrew/index.html](https://mac.install.guide/homebrew/index.html)
 
 
-
 Open Terminal.app:<br>
 - Applications > Utilities > Terminal
 
@@ -38,7 +37,7 @@ System Preference > Privacy & Security > Files & Folders <br>
 Grant _Terminal_ and _Docker_ access
 
 Most errors in installation are predominantly derived from permission errors. 
-![](readme_images/security.png)
+<img width="717" alt="security" src="https://user-images.githubusercontent.com/8246436/222874431-d45e214d-b06a-4f21-848c-aaa55ba3a5bc.png">
 
 
 # Start Clinical Document
