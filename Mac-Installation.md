@@ -44,7 +44,8 @@ Most errors in installation are predominantly derived from permission errors.
 <span style="color:red">Initialization may take an additional 30 minutes, as it will need to install several components</span>.
 
 start.command > Right Click > Open 
-![pgadmin_login.png](readme_images/start.png)
+<img width="1149" alt="start" src="https://user-images.githubusercontent.com/8246436/222874447-ea7b76fe-5f46-4263-a805-7f12c52c9a90.png">
+
 
 
 The computer's password is required to install dependencies, and for https. 
