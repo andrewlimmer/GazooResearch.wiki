@@ -34,18 +34,21 @@ brew install wget
 Apple requires that you give both _Terminal_ and _Docker_ privileges to run.
 
 System Preference > Privacy & Security > Files & Folders <br>
-Grant _Terminal_ and _Docker_ access
+
+Grant both _Terminal_ and _Docker_ access. 
+
+***You may have to run the program once to have these options become available.<br>
+
 
 Most errors in installation are predominantly derived from permission errors. 
 <img width="717" alt="security" src="https://user-images.githubusercontent.com/8246436/222874431-d45e214d-b06a-4f21-848c-aaa55ba3a5bc.png">
 
 
 # Start Clinical Document
-<span style="color:red">Initialization may take an additional 30 minutes, as it will need to install several components</span>.
+<span style="color:red">Initialization may take an additional 30 minutes as we need to install the images from docker hub.docker.com</span>
 
 start.command > Right Click > Open 
 <img width="1149" alt="start" src="https://user-images.githubusercontent.com/8246436/222874447-ea7b76fe-5f46-4263-a805-7f12c52c9a90.png">
-
 
 
 The computer's password is required to install dependencies, and for https. 
