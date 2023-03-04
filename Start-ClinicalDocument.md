@@ -1,6 +1,6 @@
 # Start Clinical Document
 
-start.command > Right Click > Open 
+start.command > Right Click > Open <br>
 <img width="1149" alt="start" src="https://user-images.githubusercontent.com/8246436/222874447-ea7b76fe-5f46-4263-a805-7f12c52c9a90.png">
 
 
