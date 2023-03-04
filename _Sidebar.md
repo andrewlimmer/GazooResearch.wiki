@@ -1,7 +1,7 @@
-- [[Installation|Installation]]
+- [Mac Installation](https://github.com/andrewlimmer/ClinicalDocument/wiki/Mac-Installation)
 
 
-- [Start Clinical Document](#start-clinical-document)
+- [Start _ClinicalDocument_](https://github.com/andrewlimmer/ClinicalDocument/wiki/Mac-Installation)
 - [Accessing Clinical Document](#accessing-clinical-document)
 - Components:
 - [PgAdmin](#pgadmin)
