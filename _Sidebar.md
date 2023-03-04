@@ -3,3 +3,5 @@
 [Start _ClinicalDocument_](https://github.com/andrewlimmer/ClinicalDocument/wiki/Start-ClinicalDocument)
 
 [Uploading Documents](https://github.com/andrewlimmer/ClinicalDocument/wiki/Uploading-Documents)
+
+[PgAdmin](https://github.com/andrewlimmer/ClinicalDocument/wiki/PgAdmin)
