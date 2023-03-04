@@ -45,7 +45,6 @@ Most errors in installation are predominantly derived from permission errors.
 
 
 # Start Clinical Document
-<span style="color:red">Initialization may take an additional 30 minutes as we need to install the images from docker hub.docker.com</span>
 
 start.command > Right Click > Open 
 <img width="1149" alt="start" src="https://user-images.githubusercontent.com/8246436/222874447-ea7b76fe-5f46-4263-a805-7f12c52c9a90.png">
@@ -71,4 +70,5 @@ eddbd0f75f74b6bb7380903dcdd7ffca75587db539609b4442d798d2b0076d26
 
 Enter Encryption Key: (64 Hexadecimal; lower case letters [a-f] and numbers allowed):
 ```
-<span style="color:red">Wait an additional 30 minutes. The program will download from docker hub https://hub.docker.com/repositories/andrewlimmer. </span>
+
+<span style="color:red">Initialization may take an additional 30 minutes as we need to install the images from docker https://hub.docker.com/repositories/andrewlimmer. </span>
