@@ -1,21 +1,19 @@
 ### Install docker
 Mac: [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
 
-### Install docker compose
-Install docker-compose if not installed with docker (separate instillation in linux) <br>
-Ref: [https://docs.docker.com/compose/install/](https://docs.docker.com/compose/install/)
-
 ### Install Git and OpenSSL 
 Ref: [https://mac.install.guide/homebrew/index.html](https://mac.install.guide/homebrew/index.html)
+
+
 
 Open Terminal.app:<br>
 - Applications > Utilities > Terminal
 
-Copy & Paste the following commands in the "Terminal" application<br>
+Copy & Paste the following commands into the _Terminal_ application<br>
 
 ``` 
 
-# Install Homebrew
+# Install Homebrew. This may take 15 minute
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> ~/.bash_profile
 eval "$(/opt/homebrew/bin/brew shellenv)"
@@ -32,12 +30,14 @@ brew install git
 # Install wget
 brew install wget
 ```
-### Grant Priviliges
+
+### Grant Privileges
+Apple requires that you give both _Terminal_ and _Docker_ privileges to run.
 
 System Preference > Privacy & Security > Files & Folders <br>
-Grant "Terminal" and "Docker" access
+Grant _Terminal_ and _Docker_ access
 
-Most errors in installation are predmoniantly derived from permission errors. 
+Most errors in installation are predominantly derived from permission errors. 
 ![](readme_images/security.png)
 
 
