@@ -1,4 +1,5 @@
-- [Installation](Installation)
+- [[Installation|Installation]]
+
 
 - [Start Clinical Document](#start-clinical-document)
 - [Accessing Clinical Document](#accessing-clinical-document)
