@@ -1,4 +1,3 @@
-# Install Dependencies
 ### Install docker
 Mac:<br>
 [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
