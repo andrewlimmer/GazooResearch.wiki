@@ -1,9 +1,14 @@
-[Installation: MacOS](https://github.com/andrewlimmer/ClinicalDocument/wiki/Mac-Installation)
+[Installation: MacOS](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Mac-Installation)
 
-[Start _ClinicalDocument_](https://github.com/andrewlimmer/ClinicalDocument/wiki/Start-ClinicalDocument)
+[Installation: Ubuntu](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Ubuntu-Installation)
 
-[Uploading Documents](https://github.com/andrewlimmer/ClinicalDocument/wiki/Uploading-Documents)
+[Start _ClinicalDocument_](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Start-ClinicalDocument)
 
-[PgAdmin](https://github.com/andrewlimmer/ClinicalDocument/wiki/PgAdmin)
+[Uploading Documents](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Uploading-Documents)
 
-[Jupyter](https://github.com/andrewlimmer/ClinicalDocument/wiki/Jupyter)
+[PgAdmin](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/PgAdmin)
+
+[Jupyter](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Jupyter)
+
+[Security](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Security)
+
