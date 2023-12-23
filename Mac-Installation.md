@@ -29,7 +29,7 @@ brew install wget
 ### Grant Privileges
 Apple requires that you give both _Terminal_ and _Docker_ privileges to run.
 
-System Preference > Privacy & Security > Files & Folders <br>
+- System Preference > Privacy & Security > Files & Folders <br>
 
 Grant both _Terminal_ and _Docker_ access. 
 
