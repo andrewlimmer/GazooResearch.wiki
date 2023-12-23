@@ -37,7 +37,7 @@ Grant both _Terminal_ and _Docker_ access.
 
 <img width="717" alt="security" src="https://user-images.githubusercontent.com/8246436/222874431-d45e214d-b06a-4f21-848c-aaa55ba3a5bc.png">
 
-# Start Clinical Document
+### Start Clinical Document
 
 start.command > Right Click > Open 
 <img width="1149" alt="start" src="https://user-images.githubusercontent.com/8246436/222874447-ea7b76fe-5f46-4263-a805-7f12c52c9a90.png">
