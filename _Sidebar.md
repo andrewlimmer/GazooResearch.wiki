@@ -1,6 +1,6 @@
-[Installation: MacOS](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Mac-Installation)
+[Installation: MacOS](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Installation-Mac)
 
-[Installation: Ubuntu](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Ubuntu-Installation)
+[Installation: Ubuntu](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Installation-Ubuntu)
 
 [Start _ClinicalDocument_](https://github.com/andrewlimmer/ClinicalDocumentDB/wiki/Start-ClinicalDocument)
 
