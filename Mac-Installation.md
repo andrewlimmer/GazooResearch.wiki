@@ -1,17 +1,16 @@
 ### Install docker
 Mac: [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
 
-### Install Git and OpenSSL 
-Ref: [https://mac.install.guide/homebrew/index.html](https://mac.install.guide/homebrew/index.html)
 
+### Install Homebrew 
+Ref: [https://mac.install.guide/homebrew/index.html](https://mac.install.guide/homebrew/index.html)
 
 Open Terminal.app:<br>
 - Applications > Utilities > Terminal
 
 Copy & Paste the following commands into the _Terminal_ application<br>
 
-``` 
-
+```
 # Install Homebrew. This may take 15 minute
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> ~/.bash_profile
