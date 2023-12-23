@@ -16,11 +16,8 @@ Copy & Paste the following commands into the _Terminal_ application<br>
 (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> ~/.bash_profile
 eval "$(/opt/homebrew/bin/brew shellenv)"
   
-# Install OpenSSL
-brew install openssl@1.1
-brew link --force openssl@1.1
-echo 'export PATH="/opt/homebrew/opt/openssl@1.1/bin:$PATH"' >> ~/.zshrc
-source ~/.zshrc
+# Install mkcert
+brew install mkcert
 
 # Install Git
 brew install git
